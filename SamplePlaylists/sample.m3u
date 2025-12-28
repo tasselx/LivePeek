@@ -1,0 +1,35 @@
+#EXTM3U
+# LivePeek 示例播放列表
+# 注意：以下 URL 仅为占位符，不是真实的流媒体地址
+
+#EXTINF:-1 tvg-id="sample1" tvg-name="Sample Channel 1" tvg-logo="https://via.placeholder.com/100x100?text=CH1" group-title="示例分组",示例频道 1
+http://example.com/placeholder/stream1.m3u8
+
+#EXTINF:-1 tvg-id="sample2" tvg-name="Sample Channel 2" tvg-logo="https://via.placeholder.com/100x100?text=CH2" group-title="示例分组",示例频道 2
+http://example.com/placeholder/stream2.m3u8
+
+#EXTINF:-1 tvg-id="news1" tvg-name="News Channel" tvg-logo="https://via.placeholder.com/100x100?text=NEWS" group-title="新闻",新闻频道
+http://example.com/placeholder/news.m3u8
+
+#EXTINF:-1 tvg-id="sports1" tvg-name="Sports Channel" tvg-logo="https://via.placeholder.com/100x100?text=SPORTS" group-title="体育",体育频道
+http://example.com/placeholder/sports.m3u8
+
+#EXTINF:-1 tvg-id="movie1" tvg-name="Movie Channel" tvg-logo="https://via.placeholder.com/100x100?text=MOVIE" group-title="电影",电影频道
+http://example.com/placeholder/movie.m3u8
+
+#EXTINF:-1 tvg-id="music1" tvg-name="Music Channel" tvg-logo="https://via.placeholder.com/100x100?text=MUSIC" group-title="音乐",音乐频道
+http://example.com/placeholder/music.m3u8
+
+#EXTINF:-1 tvg-id="kids1" tvg-name="Kids Channel" tvg-logo="https://via.placeholder.com/100x100?text=KIDS" group-title="少儿",少儿频道
+http://example.com/placeholder/kids.m3u8
+
+#EXTINF:-1 tvg-id="doc1" tvg-name="Documentary Channel" tvg-logo="https://via.placeholder.com/100x100?text=DOC" group-title="纪录片",纪录片频道
+http://example.com/placeholder/documentary.m3u8
+
+# 带回看功能的频道示例
+#EXTINF:-1 tvg-id="catchup1" tvg-name="Catchup Channel" tvg-logo="https://via.placeholder.com/100x100?text=CATCHUP" group-title="回看测试" catchup="shift" catchup-days="7" catchup-source="http://example.com/catchup/${start}/${end}",回看测试频道
+http://example.com/placeholder/catchup.m3u8
+
+# 无分组的频道
+#EXTINF:-1 tvg-id="misc1" tvg-name="Misc Channel",杂项频道
+http://example.com/placeholder/misc.m3u8

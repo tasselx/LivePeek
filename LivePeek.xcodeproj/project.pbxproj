@@ -1,0 +1,500 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C00000000000000000000001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B000000000000000000000001 /* ContentView.swift */; };
+		C00000000000000000000002 /* LivePeekApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B000000000000000000000002 /* LivePeekApp.swift */; };
+		C00000000000000000000003 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = B000000000000000000000005 /* AppConfig.swift */; };
+		C00000000000000000000004 /* Channel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B000000000000000000000006 /* Channel.swift */; };
+		C00000000000000000000005 /* EPGProgram.swift in Sources */ = {isa = PBXBuildFile; fileRef = B000000000000000000000007 /* EPGProgram.swift */; };
+		C00000000000000000000006 /* PlaybackHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = B000000000000000000000008 /* PlaybackHistory.swift */; };
+		C00000000000000000000007 /* CacheService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B000000000000000000000009 /* CacheService.swift */; };
+		C00000000000000000000008 /* ConfigService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000000A /* ConfigService.swift */; };
+		C00000000000000000000009 /* EPGService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000000B /* EPGService.swift */; };
+		C0000000000000000000000A /* PlayerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000000C /* PlayerService.swift */; };
+		C0000000000000000000000B /* PlaylistParserService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000000D /* PlaylistParserService.swift */; };
+		C0000000000000000000000C /* PreviewService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000000E /* PreviewService.swift */; };
+		C0000000000000000000000D /* SyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000000F /* SyncService.swift */; };
+		C0000000000000000000000E /* ChannelViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B000000000000000000000010 /* ChannelViewModel.swift */; };
+		C0000000000000000000000F /* ConfigViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B000000000000000000000011 /* ConfigViewModel.swift */; };
+		C00000000000000000000010 /* EPGViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B000000000000000000000012 /* EPGViewModel.swift */; };
+		C00000000000000000000011 /* PlayerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B000000000000000000000013 /* PlayerViewModel.swift */; };
+		C00000000000000000000012 /* AddChannelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B000000000000000000000014 /* AddChannelView.swift */; };
+		C00000000000000000000013 /* ChannelListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B000000000000000000000015 /* ChannelListView.swift */; };
+		C00000000000000000000014 /* ConfigListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B000000000000000000000016 /* ConfigListView.swift */; };
+		C00000000000000000000015 /* EPGView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B000000000000000000000017 /* EPGView.swift */; };
+		C00000000000000000000016 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B000000000000000000000018 /* MainView.swift */; };
+		C00000000000000000000017 /* PlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B000000000000000000000019 /* PlayerView.swift */; };
+		C00000000000000000000018 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000001A /* SettingsView.swift */; };
+		C00000000000000000000019 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B000000000000000000000004 /* Assets.xcassets */; };
+		C0000000000000000000001A /* LivePeekTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000001B /* LivePeekTests.swift */; };
+		C0000000000000000000001B /* PlaylistParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000001C /* PlaylistParserTests.swift */; };
+		C0000000000000000000001C /* EPGParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000001D /* EPGParserTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		H000000000000000000000002 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A00000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A00000000000000000000002;
+			remoteInfo = LivePeek;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		B000000000000000000000001 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B000000000000000000000002 /* LivePeekApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LivePeekApp.swift; sourceTree = "<group>"; };
+		B000000000000000000000003 /* LivePeek.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LivePeek.entitlements; sourceTree = "<group>"; };
+		B000000000000000000000023 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B000000000000000000000004 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B000000000000000000000005 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
+		B000000000000000000000006 /* Channel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Channel.swift; sourceTree = "<group>"; };
+		B000000000000000000000007 /* EPGProgram.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EPGProgram.swift; sourceTree = "<group>"; };
+		B000000000000000000000008 /* PlaybackHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackHistory.swift; sourceTree = "<group>"; };
+		B000000000000000000000009 /* CacheService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CacheService.swift; sourceTree = "<group>"; };
+		B00000000000000000000000A /* ConfigService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfigService.swift; sourceTree = "<group>"; };
+		B00000000000000000000000B /* EPGService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EPGService.swift; sourceTree = "<group>"; };
+		B00000000000000000000000C /* PlayerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerService.swift; sourceTree = "<group>"; };
+		B00000000000000000000000D /* PlaylistParserService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaylistParserService.swift; sourceTree = "<group>"; };
+		B00000000000000000000000E /* PreviewService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewService.swift; sourceTree = "<group>"; };
+		B00000000000000000000000F /* SyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncService.swift; sourceTree = "<group>"; };
+		B000000000000000000000010 /* ChannelViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChannelViewModel.swift; sourceTree = "<group>"; };
+		B000000000000000000000011 /* ConfigViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfigViewModel.swift; sourceTree = "<group>"; };
+		B000000000000000000000012 /* EPGViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EPGViewModel.swift; sourceTree = "<group>"; };
+		B000000000000000000000013 /* PlayerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerViewModel.swift; sourceTree = "<group>"; };
+		B000000000000000000000014 /* AddChannelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddChannelView.swift; sourceTree = "<group>"; };
+		B000000000000000000000015 /* ChannelListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChannelListView.swift; sourceTree = "<group>"; };
+		B000000000000000000000016 /* ConfigListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfigListView.swift; sourceTree = "<group>"; };
+		B000000000000000000000017 /* EPGView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EPGView.swift; sourceTree = "<group>"; };
+		B000000000000000000000018 /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		B000000000000000000000019 /* PlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerView.swift; sourceTree = "<group>"; };
+		B00000000000000000000001A /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B00000000000000000000001B /* LivePeekTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LivePeekTests.swift; sourceTree = "<group>"; };
+		B00000000000000000000001C /* PlaylistParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaylistParserTests.swift; sourceTree = "<group>"; };
+		B00000000000000000000001D /* EPGParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EPGParserTests.swift; sourceTree = "<group>"; };
+		B00000000000000000000001E /* sample.m3u */ = {isa = PBXFileReference; lastKnownFileType = text; path = sample.m3u; sourceTree = "<group>"; };
+		B00000000000000000000001F /* sample.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = sample.txt; sourceTree = "<group>"; };
+		B000000000000000000000020 /* sample_epg.xml */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = sample_epg.xml; sourceTree = "<group>"; };
+		B000000000000000000000021 /* LivePeek.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = LivePeek.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B000000000000000000000022 /* LivePeekTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = LivePeekTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E00000000000000000000003 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E00000000000000000000005 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D00000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				D00000000000000000000002 /* LivePeek */,
+				D00000000000000000000007 /* LivePeekTests */,
+				D00000000000000000000008 /* SamplePlaylists */,
+				D00000000000000000000009 /* Products */,
+				D0000000000000000000000A /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		D00000000000000000000002 /* LivePeek */ = {
+			isa = PBXGroup;
+			children = (
+				B000000000000000000000004 /* Assets.xcassets */,
+				B000000000000000000000023 /* Info.plist */,
+				B000000000000000000000003 /* LivePeek.entitlements */,
+				B000000000000000000000002 /* LivePeekApp.swift */,
+				B000000000000000000000001 /* ContentView.swift */,
+				D00000000000000000000003 /* Models */,
+				D00000000000000000000004 /* Services */,
+				D00000000000000000000005 /* ViewModels */,
+				D00000000000000000000006 /* Views */,
+			);
+			path = LivePeek;
+			sourceTree = "<group>";
+		};
+		D00000000000000000000003 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B000000000000000000000005 /* AppConfig.swift */,
+				B000000000000000000000006 /* Channel.swift */,
+				B000000000000000000000007 /* EPGProgram.swift */,
+				B000000000000000000000008 /* PlaybackHistory.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D00000000000000000000004 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B000000000000000000000009 /* CacheService.swift */,
+				B00000000000000000000000A /* ConfigService.swift */,
+				B00000000000000000000000B /* EPGService.swift */,
+				B00000000000000000000000C /* PlayerService.swift */,
+				B00000000000000000000000D /* PlaylistParserService.swift */,
+				B00000000000000000000000E /* PreviewService.swift */,
+				B00000000000000000000000F /* SyncService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		D00000000000000000000005 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				B000000000000000000000010 /* ChannelViewModel.swift */,
+				B000000000000000000000011 /* ConfigViewModel.swift */,
+				B000000000000000000000012 /* EPGViewModel.swift */,
+				B000000000000000000000013 /* PlayerViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		D00000000000000000000006 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B000000000000000000000014 /* AddChannelView.swift */,
+				B000000000000000000000015 /* ChannelListView.swift */,
+				B000000000000000000000016 /* ConfigListView.swift */,
+				B000000000000000000000017 /* EPGView.swift */,
+				B000000000000000000000018 /* MainView.swift */,
+				B000000000000000000000019 /* PlayerView.swift */,
+				B00000000000000000000001A /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		D00000000000000000000007 /* LivePeekTests */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000001D /* EPGParserTests.swift */,
+				B00000000000000000000001B /* LivePeekTests.swift */,
+				B00000000000000000000001C /* PlaylistParserTests.swift */,
+			);
+			path = LivePeekTests;
+			sourceTree = "<group>";
+		};
+		D00000000000000000000008 /* SamplePlaylists */ = {
+			isa = PBXGroup;
+			children = (
+				B000000000000000000000020 /* sample_epg.xml */,
+				B00000000000000000000001E /* sample.m3u */,
+				B00000000000000000000001F /* sample.txt */,
+			);
+			path = SamplePlaylists;
+			sourceTree = "<group>";
+		};
+		D00000000000000000000009 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B000000000000000000000021 /* LivePeek.app */,
+				B000000000000000000000022 /* LivePeekTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D0000000000000000000000A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A00000000000000000000002 /* LivePeek */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = G00000000000000000000002 /* Build configuration list for PBXNativeTarget "LivePeek" */;
+			buildPhases = (
+				E00000000000000000000001 /* Sources */,
+				E00000000000000000000003 /* Frameworks */,
+				E00000000000000000000002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LivePeek;
+			productName = LivePeek;
+			productReference = B000000000000000000000021 /* LivePeek.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A00000000000000000000003 /* LivePeekTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = G00000000000000000000003 /* Build configuration list for PBXNativeTarget "LivePeekTests" */;
+			buildPhases = (
+				E00000000000000000000004 /* Sources */,
+				E00000000000000000000005 /* Frameworks */,
+				E00000000000000000000006 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				H000000000000000000000001 /* PBXTargetDependency */,
+			);
+			name = LivePeekTests;
+			productName = LivePeekTests;
+			productReference = B000000000000000000000022 /* LivePeekTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+			};
+			buildConfigurationList = G00000000000000000000001 /* Build configuration list for PBXProject "LivePeek" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D00000000000000000000001;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A00000000000000000000002 /* LivePeek */,
+				A00000000000000000000003 /* LivePeekTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E00000000000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C00000000000000000000019 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E00000000000000000000006 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E00000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C00000000000000000000001 /* ContentView.swift in Sources */,
+				C00000000000000000000002 /* LivePeekApp.swift in Sources */,
+				C00000000000000000000003 /* AppConfig.swift in Sources */,
+				C00000000000000000000004 /* Channel.swift in Sources */,
+				C00000000000000000000005 /* EPGProgram.swift in Sources */,
+				C00000000000000000000006 /* PlaybackHistory.swift in Sources */,
+				C00000000000000000000007 /* CacheService.swift in Sources */,
+				C00000000000000000000008 /* ConfigService.swift in Sources */,
+				C00000000000000000000009 /* EPGService.swift in Sources */,
+				C0000000000000000000000A /* PlayerService.swift in Sources */,
+				C0000000000000000000000B /* PlaylistParserService.swift in Sources */,
+				C0000000000000000000000C /* PreviewService.swift in Sources */,
+				C0000000000000000000000D /* SyncService.swift in Sources */,
+				C0000000000000000000000E /* ChannelViewModel.swift in Sources */,
+				C0000000000000000000000F /* ConfigViewModel.swift in Sources */,
+				C00000000000000000000010 /* EPGViewModel.swift in Sources */,
+				C00000000000000000000011 /* PlayerViewModel.swift in Sources */,
+				C00000000000000000000012 /* AddChannelView.swift in Sources */,
+				C00000000000000000000013 /* ChannelListView.swift in Sources */,
+				C00000000000000000000014 /* ConfigListView.swift in Sources */,
+				C00000000000000000000015 /* EPGView.swift in Sources */,
+				C00000000000000000000016 /* MainView.swift in Sources */,
+				C00000000000000000000017 /* PlayerView.swift in Sources */,
+				C00000000000000000000018 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E00000000000000000000004 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C0000000000000000000001A /* LivePeekTests.swift in Sources */,
+				C0000000000000000000001B /* PlaylistParserTests.swift in Sources */,
+				C0000000000000000000001C /* EPGParserTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		H000000000000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A00000000000000000000002 /* LivePeek */;
+			targetProxy = H000000000000000000000002 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F00000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEVELOPMENT_TEAM = "";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		F00000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEVELOPMENT_TEAM = "";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		F00000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = LivePeek/LivePeek.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LivePeek/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = LivePeek;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.video";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.LivePeek;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F00000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = LivePeek/LivePeek.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LivePeek/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = LivePeek;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.video";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.LivePeek;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F00000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.LivePeekTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LivePeek.app/Contents/MacOS/LivePeek";
+			};
+			name = Debug;
+		};
+		F00000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.LivePeekTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LivePeek.app/Contents/MacOS/LivePeek";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		G00000000000000000000001 /* Build configuration list for PBXProject "LivePeek" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F00000000000000000000001 /* Debug */,
+				F00000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		G00000000000000000000002 /* Build configuration list for PBXNativeTarget "LivePeek" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F00000000000000000000003 /* Debug */,
+				F00000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		G00000000000000000000003 /* Build configuration list for PBXNativeTarget "LivePeekTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F00000000000000000000005 /* Debug */,
+				F00000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A00000000000000000000001 /* Project object */;
+}

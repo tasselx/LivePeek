@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- LivePeek 示例 EPG (XMLTV 格式) -->
+<tv generator-info-name="LivePeek Sample EPG">
+    <!-- 频道定义 -->
+    <channel id="sample1">
+        <display-name>示例频道 1</display-name>
+        <icon src="https://via.placeholder.com/100x100?text=CH1"/>
+    </channel>
+    
+    <channel id="sample2">
+        <display-name>示例频道 2</display-name>
+        <icon src="https://via.placeholder.com/100x100?text=CH2"/>
+    </channel>
+    
+    <channel id="news1">
+        <display-name>新闻频道</display-name>
+        <icon src="https://via.placeholder.com/100x100?text=NEWS"/>
+    </channel>
+    
+    <channel id="sports1">
+        <display-name>体育频道</display-name>
+        <icon src="https://via.placeholder.com/100x100?text=SPORTS"/>
+    </channel>
+    
+    <!-- 节目单 -->
+    <!-- 示例频道 1 -->
+    <programme start="20231225060000 +0800" stop="20231225080000 +0800" channel="sample1">
+        <title>早间新闻</title>
+        <desc>每日早间新闻播报</desc>
+        <category>新闻</category>
+    </programme>
+    
+    <programme start="20231225080000 +0800" stop="20231225100000 +0800" channel="sample1">
+        <title>生活百科</title>
+        <desc>生活小技巧分享</desc>
+        <category>生活</category>
+    </programme>
+    
+    <programme start="20231225100000 +0800" stop="20231225120000 +0800" channel="sample1">
+        <title>电影时间</title>
+        <desc>精选电影放映</desc>
+        <category>电影</category>
+    </programme>
+    
+    <programme start="20231225120000 +0800" stop="20231225130000 +0800" channel="sample1">
+        <title>午间新闻</title>
+        <desc>午间新闻播报</desc>
+        <category>新闻</category>
+    </programme>
+    
+    <programme start="20231225130000 +0800" stop="20231225150000 +0800" channel="sample1">
+        <title>纪录片</title>
+        <desc>自然探索纪录片</desc>
+        <category>纪录片</category>
+    </programme>
+    
+    <programme start="20231225150000 +0800" stop="20231225180000 +0800" channel="sample1">
+        <title>电视剧</title>
+        <desc>热播电视剧</desc>
+        <category>电视剧</category>
+    </programme>
+    
+    <programme start="20231225180000 +0800" stop="20231225190000 +0800" channel="sample1">
+        <title>晚间新闻</title>
+        <desc>晚间新闻联播</desc>
+        <category>新闻</category>
+    </programme>
+    
+    <programme start="20231225190000 +0800" stop="20231225210000 +0800" channel="sample1">
+        <title>综艺节目</title>
+        <desc>热门综艺</desc>
+        <category>综艺</category>
+    </programme>
+    
+    <programme start="20231225210000 +0800" stop="20231225230000 +0800" channel="sample1">
+        <title>电影之夜</title>
+        <desc>精选大片</desc>
+        <category>电影</category>
+    </programme>
+    
+    <!-- 新闻频道 -->
+    <programme start="20231225060000 +0800" stop="20231225070000 +0800" channel="news1">
+        <title>早间快讯</title>
+        <desc>最新新闻快讯</desc>
+        <category>新闻</category>
+    </programme>
+    
+    <programme start="20231225070000 +0800" stop="20231225080000 +0800" channel="news1">
+        <title>财经早报</title>
+        <desc>财经新闻</desc>
+        <category>财经</category>
+    </programme>
+    
+    <programme start="20231225080000 +0800" stop="20231225120000 +0800" channel="news1">
+        <title>新闻直播间</title>
+        <desc>全天候新闻直播</desc>
+        <category>新闻</category>
+    </programme>
+    
+    <programme start="20231225120000 +0800" stop="20231225130000 +0800" channel="news1">
+        <title>午间30分</title>
+        <desc>午间新闻精选</desc>
+        <category>新闻</category>
+    </programme>
+    
+    <programme start="20231225130000 +0800" stop="20231225180000 +0800" channel="news1">
+        <title>新闻直播间</title>
+        <desc>全天候新闻直播</desc>
+        <category>新闻</category>
+    </programme>
+    
+    <programme start="20231225180000 +0800" stop="20231225190000 +0800" channel="news1">
+        <title>新闻联播</title>
+        <desc>每日新闻联播</desc>
+        <category>新闻</category>
+    </programme>
+    
+    <programme start="20231225190000 +0800" stop="20231225200000 +0800" channel="news1">
+        <title>焦点访谈</title>
+        <desc>深度新闻报道</desc>
+        <category>新闻</category>
+    </programme>
+    
+    <!-- 体育频道 -->
+    <programme start="20231225080000 +0800" stop="20231225100000 +0800" channel="sports1">
+        <title>体育晨报</title>
+        <desc>体育新闻</desc>
+        <category>体育</category>
+    </programme>
+    
+    <programme start="20231225100000 +0800" stop="20231225120000 +0800" channel="sports1">
+        <title>足球精选</title>
+        <desc>精彩足球比赛回放</desc>
+        <category>足球</category>
+    </programme>
+    
+    <programme start="20231225120000 +0800" stop="20231225140000 +0800" channel="sports1">
+        <title>篮球时间</title>
+        <desc>NBA 精彩集锦</desc>
+        <category>篮球</category>
+    </programme>
+    
+    <programme start="20231225140000 +0800" stop="20231225160000 +0800" channel="sports1">
+        <title>网球公开赛</title>
+        <desc>网球比赛直播</desc>
+        <category>网球</category>
+    </programme>
+    
+    <programme start="20231225160000 +0800" stop="20231225180000 +0800" channel="sports1">
+        <title>极限运动</title>
+        <desc>极限运动精选</desc>
+        <category>极限运动</category>
+    </programme>
+    
+    <programme start="20231225180000 +0800" stop="20231225200000 +0800" channel="sports1">
+        <title>体育新闻</title>
+        <desc>每日体育新闻</desc>
+        <category>体育</category>
+    </programme>
+    
+    <programme start="20231225200000 +0800" stop="20231225230000 +0800" channel="sports1">
+        <title>足球之夜</title>
+        <desc>足球比赛直播</desc>
+        <category>足球</category>
+    </programme>
+</tv>
